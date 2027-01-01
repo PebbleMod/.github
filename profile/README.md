@@ -7,3 +7,4 @@ PebbleMod includes improved customisation, workflow enhancements, new addons, ma
 Sites:
 
  - https://pebblemod.github.io
+ - https://pebblemod.github.io/extension-gallery
